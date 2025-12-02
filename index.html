@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Assesment Amadeus">
+    <title>Web Page Basics</title>
+
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@600&family=Montserrat:ital,wght@0,400;0,700;1,400&display=swap" as="style">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@600&family=Montserrat:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- hero -->
+    <div class="hero-section">
+        <img 
+          src="/hero.webp" 
+          alt="A large placeholder image." 
+          class="hero-image"
+          width="720"
+          height="405"
+        >
+    </div>
+
+    <header>
+        <h1 class="page-title">A Simple and Styled Web Page</h1>
+    </header>
+
+    <!-- text content -->
+    <section class="content-section">
+        <p class="body-text">
+            This paragraph demonstrates styled body text using the <strong>Montserrat</strong> font. It's centered
+            and uses a dark gray color. We can include <strong>bolded</strong> text, <u>underlined</u> text, and also 
+            <em>italicized</em> text for emphasis.
+        </p>
+        <p class="body-text">
+            For an example of an external link, please visit the 
+            <a href="https://www.google.com" target="_blank">Google homepage</a>. 
+            This link opens in a new tab.
+        </p>
+    </section>
+
+    <!-- video -->
+    <section class="video-section">
+        <div class="video-container">
+            <video controls>
+                <source src="https://amadeus.com/content/dam/amadeuswebevo/brand/amadeus/videos/backgrounds/Nevio.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+    </section>
+
+    <!-- form -->
+    <section class="form-section">
+        <h2>Contact Us</h2>
+        <form action="" method="GET" class="contact-form">
+            <div class="form-group">
+                <label for="first-name">First Name:</label>
+                <input type="text" id="first-name" name="first-name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="last-name">Last Name:</label>
+                <input type="text" id="last-name" name="last-name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="telephone">Telephone:</label>
+                <input type="tel" id="telephone" name="telephone">
+            </div>
+
+            <button type="submit">Submit Information</button>
+        </form>
+    </section>
+
+</body>
+</html>

@@ -1,0 +1,161 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+}
+
+
+h2 {
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+
+/* applying font style, color, and alignment to the page title */
+.page-title {
+    font-family: 'IBM Plex Serif', serif;
+    text-align: center;
+    color: black;
+    font-size: 3em;
+    padding: 20px 0;
+}
+
+.hero-section {
+    width: 100%;
+    max-height: 400px;
+    overflow: hidden;
+}
+
+.hero-image {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.content-section {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* applying styles for body text, alignment, color. Italized, bolded, and underlined applied via html tags <em>, <strong>, and <u>  */
+.body-text {
+    text-align: center;
+    color: #5A5A5A;
+    font-size: 1.1em;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.body-text a {
+    text-decoration: none;
+    color: #0050d4;
+    border-bottom: 1px solid #0050d4;
+}
+
+.body-text a:hover {
+    color: #0056b3;
+    border-bottom: 1px solid #0056b3;
+}
+
+.video-section {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.video-container {
+    width: 100%;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.video-container video {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    display: block;
+}
+
+.form-section {
+    background-color: #f4f4f4;
+    padding: 40px 20px;
+}
+
+.contact-form {
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #333;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.contact-form button {
+    width: 100%;
+    padding: 12px;
+    background-color: #5A5A5A;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color .3s;
+}
+
+.contact-form button:hover {
+    background-color: #333;
+}
+
+/* ------------------- added some basic media queries for nice layout on mobile ------------------- */
+
+@media (max-width: 768px) {
+    .page-title {
+        font-size: 2.2em;
+    }
+
+    .body-text {
+        font-size: 1em;
+        padding: 0 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .page-title {
+        font-size: 1.8em;
+    }
+
+    h2 {
+        font-size: 1.4em;
+    }
+
+    .contact-form {
+        padding: 15px;
+    }
+
+    .hero-section {
+        max-height: 250px;
+    }
+}
